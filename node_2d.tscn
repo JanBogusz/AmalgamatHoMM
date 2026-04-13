@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://3p2i431svb5"]
+
+[ext_resource type="Texture2D" uid="uid://cf2a2xvdnyfg4" path="res://Assets/Bridge Heroine/Heroine base/Sprites/player-attack/player-attack-1.png" id="1_flf07"]
+[ext_resource type="Texture2D" uid="uid://cgbq5dwmql0cp" path="res://Assets/Bridge Heroine/Heroine base/Sprites/player-attack/player-attack-2.png" id="2_k73cj"]
+[ext_resource type="Texture2D" uid="uid://bcxguriyv8ov3" path="res://Assets/Bridge Heroine/Heroine base/Sprites/player-attack/player-attack-3.png" id="3_rjqkl"]
+[ext_resource type="Texture2D" uid="uid://c8ceogqb3yaav" path="res://Assets/Bridge Heroine/Heroine base/Sprites/player-attack/player-attack-4.png" id="4_fs4d3"]
+[ext_resource type="Texture2D" uid="uid://cagwedjhkdhbh" path="res://Assets/Bridge Heroine/Heroine base/Sprites/player-attack/player-attack-5.png" id="5_7vxoj"]
+[ext_resource type="Texture2D" uid="uid://cnckw36jng3cp" path="res://Assets/Bridge Heroine/Heroine base/Sprites/idle/player-idle-1.png" id="6_ei405"]
+[ext_resource type="Texture2D" uid="uid://vulmbgja5bqt" path="res://Assets/Bridge Heroine/Heroine base/Sprites/idle/player-idle-2.png" id="7_e8dv2"]
+[ext_resource type="Texture2D" uid="uid://d2vitfaqtu7fp" path="res://Assets/Bridge Heroine/Heroine base/Sprites/idle/player-idle-3.png" id="8_2nhjh"]
+[ext_resource type="Texture2D" uid="uid://tqmvvm8e1pm4" path="res://Assets/Bridge Heroine/Heroine base/Sprites/idle/player-idle-4.png" id="9_bjha6"]
+[ext_resource type="Texture2D" uid="uid://dth12smj0iy3c" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-1.png" id="10_gt76g"]
+[ext_resource type="Texture2D" uid="uid://patpkqjtdxkb" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-2.png" id="11_1fr6y"]
+[ext_resource type="Texture2D" uid="uid://csk4g7rgougql" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-3.png" id="12_2hxjc"]
+[ext_resource type="Texture2D" uid="uid://cg0wy4qiq2h2r" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-4.png" id="13_ebxd8"]
+[ext_resource type="Texture2D" uid="uid://cv36ekefjdfyq" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-5.png" id="14_2u7jv"]
+[ext_resource type="Texture2D" uid="uid://deio3busxhogd" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-6.png" id="15_24dk6"]
+[ext_resource type="Texture2D" uid="uid://7lnkc04hvwc7" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-7.png" id="16_mryly"]
+[ext_resource type="Script" uid="uid://cjqrsbheox08t" path="res://warrior.gd" id="17_kq1c5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ornx7"]
+animations = [{
+"frames": [{
+"duration": 0.6,
+"texture": ExtResource("1_flf07")
+}, {
+"duration": 0.6,
+"texture": ExtResource("2_k73cj")
+}, {
+"duration": 0.6,
+"texture": ExtResource("3_rjqkl")
+}, {
+"duration": 0.6,
+"texture": ExtResource("4_fs4d3")
+}, {
+"duration": 0.8,
+"texture": ExtResource("5_7vxoj")
+}],
+"loop": true,
+"name": &"attack_warrior",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_ei405")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_e8dv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2nhjh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bjha6")
+}],
+"loop": true,
+"name": &"idle_warrior",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.4,
+"texture": ExtResource("10_gt76g")
+}, {
+"duration": 0.4,
+"texture": ExtResource("11_1fr6y")
+}, {
+"duration": 0.4,
+"texture": ExtResource("12_2hxjc")
+}, {
+"duration": 0.4,
+"texture": ExtResource("13_ebxd8")
+}, {
+"duration": 0.4,
+"texture": ExtResource("14_2u7jv")
+}, {
+"duration": 0.4,
+"texture": ExtResource("15_24dk6")
+}, {
+"duration": 0.4,
+"texture": ExtResource("16_mryly")
+}],
+"loop": true,
+"name": &"run_warrior",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1714009456]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1220607976]
+sprite_frames = SubResource("SpriteFrames_ornx7")
+animation = &"idle_warrior"
+script = ExtResource("17_kq1c5")
