@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="AmalgamatHoMM"
+run/main_scene="uid://3p2i431svb5"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
