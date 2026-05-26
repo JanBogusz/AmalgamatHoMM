@@ -13,5 +13,5 @@ func _draw():
 	for x in grid.region.size.x:
 		for y in grid.region.size.y:
 			var p = Vector2(x, y)
-			var col = Color(1,0,0,0.3) if grid.is_point_solid(p) else Color(0,1,0,0.3)
+			var col = Color(1,0,0,0.3) if grid.is_point_solid(p) else Color(0,0,1,0.3)
 			draw_rect(Rect2(p * grid.cell_size, grid.cell_size), col)

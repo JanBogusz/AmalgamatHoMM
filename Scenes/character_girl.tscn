@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bfmyryl3lxla"]
 
+[ext_resource type="Script" uid="uid://cvkdnur5rutx8" path="res://Scripts/character_girl.gd" id="1_e6kox"]
 [ext_resource type="Texture2D" uid="uid://cf2a2xvdnyfg4" path="res://Assets/Bridge Heroine/Heroine base/Sprites/player-attack/player-attack-1.png" id="1_y4bh3"]
 [ext_resource type="Texture2D" uid="uid://cgbq5dwmql0cp" path="res://Assets/Bridge Heroine/Heroine base/Sprites/player-attack/player-attack-2.png" id="2_e6kox"]
 [ext_resource type="Texture2D" uid="uid://bcxguriyv8ov3" path="res://Assets/Bridge Heroine/Heroine base/Sprites/player-attack/player-attack-3.png" id="3_vkwfe"]
@@ -16,7 +17,6 @@
 [ext_resource type="Texture2D" uid="uid://cv36ekefjdfyq" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-5.png" id="14_seg1f"]
 [ext_resource type="Texture2D" uid="uid://deio3busxhogd" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-6.png" id="15_t75kr"]
 [ext_resource type="Texture2D" uid="uid://7lnkc04hvwc7" path="res://Assets/Bridge Heroine/Heroine base/Sprites/run/player-run-7.png" id="16_ychqd"]
-[ext_resource type="Script" uid="uid://cjqrsbheox08t" path="res://Scripts/warrior.gd" id="17_qhgj6"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ornx7"]
 animations = [{
@@ -87,7 +87,8 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e8dv2"]
 size = Vector2(32, 32)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1799688444]
+[node name="Warrior_girl" type="CharacterBody2D" unique_id=1799688444]
+script = ExtResource("1_e6kox")
 
 [node name="Warrior" type="AnimatedSprite2D" parent="." unique_id=503170659]
 texture_filter = 1
@@ -96,9 +97,12 @@ sprite_frames = SubResource("SpriteFrames_ornx7")
 animation = &"idle_warrior"
 autoplay = "idle_warrior"
 frame_progress = 0.88635683
-script = ExtResource("17_qhgj6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1770761104]
-scale = Vector2(0.5, 0.5)
 shape = SubResource("RectangleShape2D_e8dv2")
 debug_color = Color(2.5022552, 0, 0.47872546, 0.8156863)
+
+[node name="PathPreviz" type="Line2D" parent="." unique_id=718905100]
+unique_name_in_owner = true
+top_level = true
+default_color = Color(0.87583196, 0.37148872, 0.37247202, 1)
