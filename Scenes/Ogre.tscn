@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://cr4if3ea80og"]
+
+[ext_resource type="Script" uid="uid://lymug3iww1uw" path="res://Scripts/ogre.gd" id="1_ooqej"]
+[ext_resource type="Texture2D" uid="uid://buchyl7g7awqk" path="res://Assets/Ogre/Spritesheets/ogre-attack.png" id="2_k6vbq"]
+[ext_resource type="Texture2D" uid="uid://dvwkna1dcnneq" path="res://Assets/Ogre/Spritesheets/ogre-idle.png" id="3_iewqs"]
+[ext_resource type="Texture2D" uid="uid://cs0v5lybp6ila" path="res://Assets/Ogre/Spritesheets/ogre-walk.png" id="4_qrg48"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckbre"]
+atlas = ExtResource("2_k6vbq")
+region = Rect2(0, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0rin"]
+atlas = ExtResource("2_k6vbq")
+region = Rect2(144, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4w0a2"]
+atlas = ExtResource("2_k6vbq")
+region = Rect2(288, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_heact"]
+atlas = ExtResource("2_k6vbq")
+region = Rect2(432, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q1u4t"]
+atlas = ExtResource("2_k6vbq")
+region = Rect2(576, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kpud1"]
+atlas = ExtResource("2_k6vbq")
+region = Rect2(720, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_60ajj"]
+atlas = ExtResource("2_k6vbq")
+region = Rect2(864, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dpnbh"]
+atlas = ExtResource("3_iewqs")
+region = Rect2(0, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3h23e"]
+atlas = ExtResource("3_iewqs")
+region = Rect2(144, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4txoh"]
+atlas = ExtResource("3_iewqs")
+region = Rect2(288, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m0lui"]
+atlas = ExtResource("3_iewqs")
+region = Rect2(432, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_im0fs"]
+atlas = ExtResource("4_qrg48")
+region = Rect2(0, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7k2nf"]
+atlas = ExtResource("4_qrg48")
+region = Rect2(144, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dfdwu"]
+atlas = ExtResource("4_qrg48")
+region = Rect2(288, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_thwr4"]
+atlas = ExtResource("4_qrg48")
+region = Rect2(432, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s80pw"]
+atlas = ExtResource("4_qrg48")
+region = Rect2(576, 0, 144, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eyx0g"]
+atlas = ExtResource("4_qrg48")
+region = Rect2(720, 0, 144, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j3k0a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckbre")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0rin")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4w0a2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_heact")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q1u4t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kpud1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_60ajj")
+}],
+"loop": true,
+"name": &"attack-ogre",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_dpnbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3h23e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4txoh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m0lui")
+}],
+"loop": true,
+"name": &"idle-ogre",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.9,
+"texture": SubResource("AtlasTexture_im0fs")
+}, {
+"duration": 0.9,
+"texture": SubResource("AtlasTexture_7k2nf")
+}, {
+"duration": 0.9,
+"texture": SubResource("AtlasTexture_dfdwu")
+}, {
+"duration": 0.9,
+"texture": SubResource("AtlasTexture_thwr4")
+}, {
+"duration": 0.9,
+"texture": SubResource("AtlasTexture_s80pw")
+}, {
+"duration": 0.9,
+"texture": SubResource("AtlasTexture_eyx0g")
+}],
+"loop": true,
+"name": &"walk-ogre",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sxf2i"]
+size = Vector2(32, 32)
+
+[node name="Ogre" type="CharacterBody2D" unique_id=2022160565]
+script = ExtResource("1_ooqej")
+
+[node name="Ogresprite" type="AnimatedSprite2D" parent="." unique_id=278172183]
+unique_name_in_owner = true
+position = Vector2(0, -40)
+sprite_frames = SubResource("SpriteFrames_j3k0a")
+animation = &"idle-ogre"
+frame_progress = 0.45321804
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2063449504]
+shape = SubResource("RectangleShape2D_sxf2i")
+debug_color = Color(2.502, 0, 0.479, 0.816)
+
+[node name="PathPreviz" type="Line2D" parent="." unique_id=1710474249]
+unique_name_in_owner = true

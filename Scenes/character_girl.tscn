@@ -90,7 +90,8 @@ size = Vector2(32, 32)
 [node name="Warrior_girl" type="CharacterBody2D" unique_id=1799688444]
 script = ExtResource("1_e6kox")
 
-[node name="Warrior" type="AnimatedSprite2D" parent="." unique_id=503170659]
+[node name="WarriorGirlSprite" type="AnimatedSprite2D" parent="." unique_id=503170659]
+unique_name_in_owner = true
 texture_filter = 1
 position = Vector2(-1, -32)
 sprite_frames = SubResource("SpriteFrames_ornx7")
@@ -100,7 +101,7 @@ frame_progress = 0.88635683
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1770761104]
 shape = SubResource("RectangleShape2D_e8dv2")
-debug_color = Color(2.5022552, 0, 0.47872546, 0.8156863)
+debug_color = Color(2.502, 0, 0.479, 0.816)
 
 [node name="PathPreviz" type="Line2D" parent="." unique_id=718905100]
 unique_name_in_owner = true

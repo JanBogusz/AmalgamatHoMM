@@ -1,4 +1,5 @@
 extends CharacterBody2D
+@export var sprite: AnimatedSprite2D
 const SPEED = 300.0
 var grid: AStarGrid2D
 var current_cell: Vector2i; var target_cell: Vector2i; var move_pts: Array
@@ -16,6 +17,7 @@ func pos_to_cell(pos:Vector2):
 	return pos / grid.cell_size
 func _ready() -> void:
 	moving = false
+	%WarriorGirlSprite.play("idle_warrior")
 
 func _input(event: InputEvent):
 	if moving: return
@@ -30,8 +32,8 @@ func _input(event: InputEvent):
 			target_cell = target
 
 func start_move():
-	if move_pts.is_empty(): return
-	cur_pt = 0; moving = true
+	if move_pts.is_empty():  %WarriorGirlSprite.play("idle_warrior"); return
+	cur_pt = 0; %WarriorGirlSprite.play("run_warrior"); moving = true
 
 func _physics_process(_delta: float):
 	if cur_pt == move_pts.size() - 1:
