@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cbxsmb1xks8ta"]
 
-[ext_resource type="Script" uid="uid://cpx37ha51kqks" path="res://Scripts/main_menu.gd" id="1_5hy3q"]
-[ext_resource type="Texture2D" uid="uid://h0x68yshanlf" path="res://Assets/underwater-preview.png" id="2_cbhj7"]
-[ext_resource type="FontFile" uid="uid://dy21ws1cewmsj" path="res://Assets/Fonts/upheavtt.ttf" id="3_q4at1"]
+[ext_resource type="Script" uid="uid://cpx37ha51kqks" path="res://Scripts/main_menu.gd" id="1_1ehe0"]
+[ext_resource type="Texture2D" uid="uid://h0x68yshanlf" path="res://Assets/underwater-preview.png" id="1_48xlc"]
+[ext_resource type="FontFile" uid="uid://dy21ws1cewmsj" path="res://Assets/Fonts/upheavtt.ttf" id="2_1ehe0"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ce3w2"]
-texture = ExtResource("2_cbhj7")
+texture = ExtResource("1_48xlc")
 modulate_color = Color(0.70796657, 0.7079665, 0.7079665, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_erv1k"]
@@ -59,7 +59,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_5hy3q")
+script = ExtResource("1_1ehe0")
 
 [node name="Panel" type="Panel" parent="." unique_id=1241850440]
 layout_mode = 1
@@ -86,7 +86,7 @@ grow_vertical = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
-theme_override_fonts/font = ExtResource("3_q4at1")
+theme_override_fonts/font = ExtResource("2_1ehe0")
 theme_override_font_sizes/font_size = 38
 text = "Heroes of Trademarks and Copyright Infringement"
 horizontal_alignment = 1

@@ -1,7 +1,7 @@
 extends Control
 
 var grid: AStarGrid2D:
-	set(v): grid = v; queue_redraw()
+	set(v): grid = v; queue_redraw() #queue redraw necessary after every set of grid, to check for changes and to draw guidelines
 var show_grid_display: bool:
 	set(v): show_grid_display = v; queue_redraw()
 	
@@ -9,7 +9,7 @@ func toggle_grid_display(on: bool):
 	show_grid_display = on
 	
 func _draw():
-	if not grid or not show_grid_display: return
+	if not grid or not show_grid_display: return #debug color things passable and unpassable functionality
 	for x in grid.region.size.x:
 		for y in grid.region.size.y:
 			var p = Vector2(x, y)

@@ -1,5 +1,6 @@
 extends Control
 
+#menu screen options, things like grid control and visibility options would go here
 
 func _on_opt_1_pressed() -> void:
 	print("Nothing happened...")
